@@ -1,0 +1,26 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.versionsBackup
+release.properties
+
+# IDEs
+.idea/
+*.iml
+*.iws
+
+# Spark
+spark-warehouse/
+derby.log
+metastore_db/
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.temp
